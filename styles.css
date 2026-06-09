@@ -43,6 +43,33 @@ a:hover {
   padding: 4rem 0 3rem;
 }
 
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero-copy {
+  min-width: 0;
+}
+
+.hero-photo-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-photo {
+  width: 220px;
+  aspect-ratio: 1;
+  border-radius: 28px;
+  object-fit: cover;
+  object-position: 50% 18%;
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.35);
+  background: var(--surface-2);
+}
+
 .eyebrow {
   margin: 0 0 1rem;
   color: var(--accent);
@@ -125,6 +152,22 @@ li {
   margin-bottom: 0.5rem;
 }
 
+.achievements-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.achievements-list li {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
 .contact-card ul {
   list-style: none;
   padding: 0;
@@ -138,6 +181,15 @@ li {
   .hero {
     padding-top: 3rem;
   }
+
+  .hero-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-photo {
+    width: 180px;
+  }
+
   .hero-meta {
     flex-direction: column;
   }
